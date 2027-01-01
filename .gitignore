@@ -1,0 +1,46 @@
+# Eclipse workspace state (caches, indexes, history, embedded browser data)
+.metadata/
+.recommenders/
+.externalToolBuilders/
+*.launch
+local.properties
+
+# .project, .classpath and .settings/ are tracked on purpose, so that
+# each lab can be imported straight into Eclipse.
+
+# Compiled output
+bin/
+build/
+out/
+target/
+*.class
+
+# Archives and downloaded libraries (e.g. Lab3/lib JUnit console jar)
+*.jar
+*.war
+*.ear
+
+# JVM crash logs and other logs
+hs_err_pid*
+replay_pid*
+*.log
+
+# Other editors
+.idea/
+*.iml
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
